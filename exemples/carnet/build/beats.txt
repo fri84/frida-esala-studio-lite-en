@@ -1,0 +1,14 @@
+beat  1    0.00-  1.66  Your to-do list never ends?
+beat  2    2.19-  3.36  Try the 1-3-5 method.
+beat  3    3.89-  7.41  One big task. Three medium ones. Five small ones.
+beat  4    7.94- 10.60  Nine tasks max: your day becomes realistic.
+beat  5   11.12- 13.79  Try it tomorrow and tell me in the comments.
+
+stressed words:
+  beat  1    1.05  never
+  beat  2    2.74  1-3-5
+  beat  3    3.95  One
+  beat  3    5.09  Three
+  beat  3    6.49  Five
+  beat  4   10.07  realistic.
+  beat  5   13.32  comments.

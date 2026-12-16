@@ -1,0 +1,16 @@
+{
+  "titre": "The secret of Everest",
+  "format": "mystere",
+  "langue": "en",
+  "aspect": "9:16",
+  "rythme": "dynamique",
+  "voix": {
+    "fournisseur": "gratuit",
+    "vitesse": 1.08
+  },
+  "legendes": true,
+  "legendeMots": 3,
+  "sons": true,
+  "barreProgression": false,
+  "transition": null
+}

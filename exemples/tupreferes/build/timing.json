@@ -1,0 +1,279 @@
+{
+ "duree": 13.298,
+ "langue": "en",
+ "fournisseur": "estimation",
+ "estime": true,
+ "beats": [
+  {
+   "i": 1,
+   "texte": "Would you rather never be cold again, or never be hot again?",
+   "s": 0.0,
+   "e": 3.836
+  },
+  {
+   "i": 2,
+   "texte": "Travel to the past, or to the future?",
+   "s": 4.362,
+   "e": 6.762
+  },
+  {
+   "i": 3,
+   "texte": "A million dollars now, or ten thousand a month for life?",
+   "s": 7.287000000000001,
+   "e": 10.814
+  },
+  {
+   "i": 4,
+   "texte": "Answer in the comments.",
+   "s": 11.338999999999999,
+   "e": 12.716
+  }
+ ],
+ "mots": [
+  {
+   "t": "Would",
+   "s": 0.15,
+   "e": 0.469,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "you",
+   "s": 0.499,
+   "e": 0.717,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "rather",
+   "s": 0.747,
+   "e": 1.117,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "never",
+   "s": 1.147,
+   "e": 1.467,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "be",
+   "s": 1.497,
+   "e": 1.664,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "cold",
+   "s": 1.694,
+   "e": 1.962,
+   "beat": 1,
+   "emph": true
+  },
+  {
+   "t": "again,",
+   "s": 1.992,
+   "e": 2.311,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "or",
+   "s": 2.527,
+   "e": 2.693,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "never",
+   "s": 2.723,
+   "e": 3.043,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "be",
+   "s": 3.073,
+   "e": 3.239,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "hot",
+   "s": 3.269,
+   "e": 3.487,
+   "beat": 1,
+   "emph": true
+  },
+  {
+   "t": "again?",
+   "s": 3.517,
+   "e": 3.836,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "Travel",
+   "s": 4.422,
+   "e": 4.792,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "to",
+   "s": 4.822,
+   "e": 4.989,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "the",
+   "s": 5.019,
+   "e": 5.237,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "past,",
+   "s": 5.267,
+   "e": 5.535,
+   "beat": 2,
+   "emph": true
+  },
+  {
+   "t": "or",
+   "s": 5.75,
+   "e": 5.917,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "to",
+   "s": 5.947,
+   "e": 6.114,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "the",
+   "s": 6.144,
+   "e": 6.361,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "future?",
+   "s": 6.391,
+   "e": 6.762,
+   "beat": 2,
+   "emph": true
+  },
+  {
+   "t": "A",
+   "s": 7.347,
+   "e": 7.477,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "million",
+   "s": 7.507,
+   "e": 7.928,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "dollars",
+   "s": 7.958,
+   "e": 8.379,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "now,",
+   "s": 8.409,
+   "e": 8.627,
+   "beat": 3,
+   "emph": true
+  },
+  {
+   "t": "or",
+   "s": 8.842,
+   "e": 9.009,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "ten",
+   "s": 9.039,
+   "e": 9.256,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "thousand",
+   "s": 9.286,
+   "e": 9.759,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "a",
+   "s": 9.789,
+   "e": 9.918,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "month",
+   "s": 9.948,
+   "e": 10.268,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "for",
+   "s": 10.298,
+   "e": 10.515,
+   "beat": 3,
+   "emph": true
+  },
+  {
+   "t": "life?",
+   "s": 10.545,
+   "e": 10.814,
+   "beat": 3,
+   "emph": true
+  },
+  {
+   "t": "Answer",
+   "s": 11.399,
+   "e": 11.77,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "in",
+   "s": 11.8,
+   "e": 11.966,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "the",
+   "s": 11.996,
+   "e": 12.214,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "comments.",
+   "s": 12.244,
+   "e": 12.716,
+   "beat": 4,
+   "emph": true
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+node_modules/
+.venv/
+frida-esala-studio-lite-en/sons/
+exemples/*/out/*.mp4
+exemples/*/build/*.mp4
+exemples/*/audio/
+.DS_Store
+*.log

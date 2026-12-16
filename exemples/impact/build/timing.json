@@ -1,0 +1,264 @@
+{
+ "duree": 12.041,
+ "langue": "en",
+ "fournisseur": "estimation",
+ "estime": true,
+ "beats": [
+  {
+   "i": 1,
+   "texte": "You say you don't have time?",
+   "s": 0.0,
+   "e": 1.758
+  },
+  {
+   "i": 2,
+   "texte": "One day is 1440 minutes.",
+   "s": 2.284,
+   "e": 3.756
+  },
+  {
+   "i": 3,
+   "texte": "Fifteen minutes a day is 91 hours a year.",
+   "s": 4.281000000000001,
+   "e": 6.822
+  },
+  {
+   "i": 4,
+   "texte": "Enough to learn a whole new skill.",
+   "s": 7.347,
+   "e": 9.43
+  },
+  {
+   "i": 5,
+   "texte": "So, when do you start?",
+   "s": 9.956,
+   "e": 11.46
+  }
+ ],
+ "mots": [
+  {
+   "t": "You",
+   "s": 0.15,
+   "e": 0.368,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "say",
+   "s": 0.398,
+   "e": 0.615,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "you",
+   "s": 0.645,
+   "e": 0.863,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "don't",
+   "s": 0.893,
+   "e": 1.161,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "have",
+   "s": 1.191,
+   "e": 1.46,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "time?",
+   "s": 1.49,
+   "e": 1.758,
+   "beat": 1,
+   "emph": true
+  },
+  {
+   "t": "One",
+   "s": 2.344,
+   "e": 2.561,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "day",
+   "s": 2.591,
+   "e": 2.809,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "is",
+   "s": 2.839,
+   "e": 3.006,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "1440",
+   "s": 3.036,
+   "e": 3.304,
+   "beat": 2,
+   "emph": true
+  },
+  {
+   "t": "minutes.",
+   "s": 3.334,
+   "e": 3.756,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "Fifteen",
+   "s": 4.341,
+   "e": 4.762,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "minutes",
+   "s": 4.792,
+   "e": 5.214,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "a",
+   "s": 5.244,
+   "e": 5.373,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "day",
+   "s": 5.403,
+   "e": 5.621,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "is",
+   "s": 5.651,
+   "e": 5.818,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "91",
+   "s": 5.848,
+   "e": 6.014,
+   "beat": 3,
+   "emph": true
+  },
+  {
+   "t": "hours",
+   "s": 6.044,
+   "e": 6.364,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "a",
+   "s": 6.394,
+   "e": 6.523,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "year.",
+   "s": 6.553,
+   "e": 6.822,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "Enough",
+   "s": 7.407,
+   "e": 7.778,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "to",
+   "s": 7.808,
+   "e": 7.974,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "learn",
+   "s": 8.004,
+   "e": 8.324,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "a",
+   "s": 8.354,
+   "e": 8.484,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "whole",
+   "s": 8.514,
+   "e": 8.833,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "new",
+   "s": 8.863,
+   "e": 9.081,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "skill.",
+   "s": 9.111,
+   "e": 9.43,
+   "beat": 4,
+   "emph": true
+  },
+  {
+   "t": "So,",
+   "s": 10.016,
+   "e": 10.182,
+   "beat": 5,
+   "emph": false
+  },
+  {
+   "t": "when",
+   "s": 10.397,
+   "e": 10.666,
+   "beat": 5,
+   "emph": true
+  },
+  {
+   "t": "do",
+   "s": 10.696,
+   "e": 10.863,
+   "beat": 5,
+   "emph": false
+  },
+  {
+   "t": "you",
+   "s": 10.893,
+   "e": 11.11,
+   "beat": 5,
+   "emph": false
+  },
+  {
+   "t": "start?",
+   "s": 11.14,
+   "e": 11.46,
+   "beat": 5,
+   "emph": false
+  }
+ ]
+}

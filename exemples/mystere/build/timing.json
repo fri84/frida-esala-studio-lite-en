@@ -1,0 +1,272 @@
+{
+ "duree": 14.222,
+ "langue": "en",
+ "fournisseur": "estimation",
+ "estime": true,
+ "beats": [
+  {
+   "i": 1,
+   "texte": "Did you know? On Everest, there is a death zone.",
+   "s": 0.0,
+   "e": 3.452
+  },
+  {
+   "i": 2,
+   "texte": "Above 8,000 metres, there's terribly little oxygen.",
+   "s": 3.978,
+   "e": 6.945
+  },
+  {
+   "i": 3,
+   "texte": "More than 300 climbers have lost their lives there.",
+   "s": 7.470000000000001,
+   "e": 10.493
+  },
+  {
+   "i": 4,
+   "texte": "And many bodies could never be brought down.",
+   "s": 11.017999999999999,
+   "e": 13.64
+  }
+ ],
+ "mots": [
+  {
+   "t": "Did",
+   "s": 0.15,
+   "e": 0.368,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "you",
+   "s": 0.398,
+   "e": 0.615,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "know?",
+   "s": 0.645,
+   "e": 0.914,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "On",
+   "s": 1.296,
+   "e": 1.462,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "Everest,",
+   "s": 1.492,
+   "e": 1.914,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "there",
+   "s": 2.129,
+   "e": 2.448,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "is",
+   "s": 2.478,
+   "e": 2.645,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "a",
+   "s": 2.675,
+   "e": 2.804,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "death",
+   "s": 2.834,
+   "e": 3.154,
+   "beat": 1,
+   "emph": true
+  },
+  {
+   "t": "zone.",
+   "s": 3.184,
+   "e": 3.452,
+   "beat": 1,
+   "emph": true
+  },
+  {
+   "t": "Above",
+   "s": 4.038,
+   "e": 4.357,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "8,000",
+   "s": 4.387,
+   "e": 4.656,
+   "beat": 2,
+   "emph": true
+  },
+  {
+   "t": "metres,",
+   "s": 4.686,
+   "e": 5.056,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "there's",
+   "s": 5.271,
+   "e": 5.642,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "terribly",
+   "s": 5.672,
+   "e": 6.144,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "little",
+   "s": 6.174,
+   "e": 6.544,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "oxygen.",
+   "s": 6.574,
+   "e": 6.945,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "More",
+   "s": 7.53,
+   "e": 7.799,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "than",
+   "s": 7.829,
+   "e": 8.097,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "300",
+   "s": 8.127,
+   "e": 8.345,
+   "beat": 3,
+   "emph": true
+  },
+  {
+   "t": "climbers",
+   "s": 8.375,
+   "e": 8.847,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "have",
+   "s": 8.877,
+   "e": 9.146,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "lost",
+   "s": 9.176,
+   "e": 9.444,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "their",
+   "s": 9.474,
+   "e": 9.794,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "lives",
+   "s": 9.824,
+   "e": 10.143,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "there.",
+   "s": 10.173,
+   "e": 10.493,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "And",
+   "s": 11.078,
+   "e": 11.296,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "many",
+   "s": 11.326,
+   "e": 11.594,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "bodies",
+   "s": 11.624,
+   "e": 11.995,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "could",
+   "s": 12.025,
+   "e": 12.344,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "never",
+   "s": 12.374,
+   "e": 12.694,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "be",
+   "s": 12.724,
+   "e": 12.89,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "brought",
+   "s": 12.92,
+   "e": 13.341,
+   "beat": 4,
+   "emph": true
+  },
+  {
+   "t": "down.",
+   "s": 13.371,
+   "e": 13.64,
+   "beat": 4,
+   "emph": true
+  }
+ ]
+}

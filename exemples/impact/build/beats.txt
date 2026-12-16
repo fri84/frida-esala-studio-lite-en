@@ -1,0 +1,12 @@
+beat  1    0.00-  1.76  You say you don't have time?
+beat  2    2.28-  3.76  One day is 1440 minutes.
+beat  3    4.28-  6.82  Fifteen minutes a day is 91 hours a year.
+beat  4    7.35-  9.43  Enough to learn a whole new skill.
+beat  5    9.96- 11.46  So, when do you start?
+
+stressed words:
+  beat  1    1.49  time?
+  beat  2    3.04  1440
+  beat  3    5.85  91
+  beat  4    9.11  skill.
+  beat  5   10.40  when

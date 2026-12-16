@@ -1,0 +1,334 @@
+{
+ "duree": 16.536,
+ "langue": "en",
+ "fournisseur": "estimation",
+ "estime": true,
+ "beats": [
+  {
+   "i": 1,
+   "texte": "She got this message from her bank.",
+   "s": 0.0,
+   "e": 2.21
+  },
+  {
+   "i": 2,
+   "texte": "Your account is locked. Click here to unlock it.",
+   "s": 2.735,
+   "e": 5.906
+  },
+  {
+   "i": 3,
+   "texte": "She almost clicked. Then she noticed one detail.",
+   "s": 6.431,
+   "e": 9.558
+  },
+  {
+   "i": 4,
+   "texte": "A real bank will never ask for your codes by text.",
+   "s": 10.083,
+   "e": 13.156
+  },
+  {
+   "i": 5,
+   "texte": "Share this to protect your loved ones.",
+   "s": 13.682,
+   "e": 15.954
+  }
+ ],
+ "mots": [
+  {
+   "t": "She",
+   "s": 0.15,
+   "e": 0.368,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "got",
+   "s": 0.398,
+   "e": 0.615,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "this",
+   "s": 0.645,
+   "e": 0.914,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "message",
+   "s": 0.944,
+   "e": 1.365,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "from",
+   "s": 1.395,
+   "e": 1.664,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "her",
+   "s": 1.694,
+   "e": 1.911,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "bank.",
+   "s": 1.941,
+   "e": 2.21,
+   "beat": 1,
+   "emph": true
+  },
+  {
+   "t": "Your",
+   "s": 2.795,
+   "e": 3.064,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "account",
+   "s": 3.094,
+   "e": 3.515,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "is",
+   "s": 3.545,
+   "e": 3.712,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "locked.",
+   "s": 3.742,
+   "e": 4.112,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "Click",
+   "s": 4.494,
+   "e": 4.813,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "here",
+   "s": 4.843,
+   "e": 5.112,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "to",
+   "s": 5.142,
+   "e": 5.309,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "unlock",
+   "s": 5.339,
+   "e": 5.709,
+   "beat": 2,
+   "emph": true
+  },
+  {
+   "t": "it.",
+   "s": 5.739,
+   "e": 5.906,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "She",
+   "s": 6.491,
+   "e": 6.709,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "almost",
+   "s": 6.739,
+   "e": 7.109,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "clicked.",
+   "s": 7.139,
+   "e": 7.56,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "Then",
+   "s": 7.942,
+   "e": 8.211,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "she",
+   "s": 8.241,
+   "e": 8.458,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "noticed",
+   "s": 8.488,
+   "e": 8.91,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "one",
+   "s": 8.94,
+   "e": 9.157,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "detail.",
+   "s": 9.187,
+   "e": 9.558,
+   "beat": 3,
+   "emph": true
+  },
+  {
+   "t": "A",
+   "s": 10.143,
+   "e": 10.273,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "real",
+   "s": 10.303,
+   "e": 10.571,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "bank",
+   "s": 10.601,
+   "e": 10.87,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "will",
+   "s": 10.9,
+   "e": 11.168,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "never",
+   "s": 11.198,
+   "e": 11.518,
+   "beat": 4,
+   "emph": true
+  },
+  {
+   "t": "ask",
+   "s": 11.548,
+   "e": 11.765,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "for",
+   "s": 11.795,
+   "e": 12.013,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "your",
+   "s": 12.043,
+   "e": 12.311,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "codes",
+   "s": 12.341,
+   "e": 12.661,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "by",
+   "s": 12.691,
+   "e": 12.858,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "text.",
+   "s": 12.888,
+   "e": 13.156,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "Share",
+   "s": 13.742,
+   "e": 14.061,
+   "beat": 5,
+   "emph": false
+  },
+  {
+   "t": "this",
+   "s": 14.091,
+   "e": 14.36,
+   "beat": 5,
+   "emph": false
+  },
+  {
+   "t": "to",
+   "s": 14.39,
+   "e": 14.556,
+   "beat": 5,
+   "emph": false
+  },
+  {
+   "t": "protect",
+   "s": 14.586,
+   "e": 15.008,
+   "beat": 5,
+   "emph": false
+  },
+  {
+   "t": "your",
+   "s": 15.038,
+   "e": 15.306,
+   "beat": 5,
+   "emph": false
+  },
+  {
+   "t": "loved",
+   "s": 15.336,
+   "e": 15.656,
+   "beat": 5,
+   "emph": true
+  },
+  {
+   "t": "ones.",
+   "s": 15.686,
+   "e": 15.954,
+   "beat": 5,
+   "emph": true
+  }
+ ]
+}

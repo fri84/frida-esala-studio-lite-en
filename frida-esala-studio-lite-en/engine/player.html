@@ -1,0 +1,97 @@
+<!doctype html>
+<!-- Frida Esala Studio — lecteur de rendu. © Frida Esala. -->
+<html lang="en"><head><meta charset="utf-8"><link rel="icon" href="data:,"><title>Frida Esala Studio</title>
+<link rel="stylesheet" href="/node_modules/@fontsource/anton/400.css">
+<link rel="stylesheet" href="/node_modules/@fontsource/playfair-display/600.css">
+<link rel="stylesheet" href="/node_modules/@fontsource/playfair-display/600-italic.css">
+<link rel="stylesheet" href="/node_modules/@fontsource/playfair-display/700.css">
+<link rel="stylesheet" href="/node_modules/@fontsource/playfair-display/800.css">
+<link rel="stylesheet" href="/node_modules/@fontsource/cormorant-garamond/600-italic.css">
+<link rel="stylesheet" href="/node_modules/@fontsource/inter/500.css">
+<link rel="stylesheet" href="/node_modules/@fontsource/inter/600.css">
+<link rel="stylesheet" href="/node_modules/@fontsource/inter/700.css">
+<link rel="stylesheet" href="/node_modules/@fontsource/inter/800.css">
+<link rel="stylesheet" href="/node_modules/@fontsource/inter/900.css">
+<link rel="stylesheet" href="/node_modules/@fontsource/space-grotesk/500.css">
+<link rel="stylesheet" href="/node_modules/@fontsource/space-grotesk/600.css">
+<link rel="stylesheet" href="/node_modules/@fontsource/space-grotesk/700.css">
+<link rel="stylesheet" href="/node_modules/@fontsource/caveat/600.css">
+<link rel="stylesheet" href="/node_modules/@fontsource/caveat/700.css">
+<link rel="stylesheet" href="/node_modules/@fontsource/press-start-2p/400.css">
+<link rel="stylesheet" href="/node_modules/@fontsource/bangers/400.css">
+<link rel="stylesheet" href="/node_modules/@fontsource/jetbrains-mono/500.css">
+<link rel="stylesheet" href="/node_modules/@fontsource/jetbrains-mono/600.css">
+<link rel="stylesheet" href="/node_modules/@fontsource/jetbrains-mono/700.css">
+<link rel="stylesheet" href="/node_modules/@fontsource/fredoka/500.css">
+<link rel="stylesheet" href="/node_modules/@fontsource/fredoka/600.css">
+<link rel="stylesheet" href="/node_modules/@fontsource/fredoka/700.css">
+<link rel="stylesheet" href="/node_modules/@fontsource/dm-serif-display/400.css">
+<link rel="stylesheet" href="/node_modules/@fontsource/dm-serif-display/400-italic.css">
+<link rel="stylesheet" href="/node_modules/@fontsource/monoton/400.css">
+<link rel="stylesheet" href="/node_modules/@fontsource/permanent-marker/400.css">
+<link rel="stylesheet" href="/node_modules/@fontsource/shrikhand/400.css">
+<link rel="stylesheet" href="/node_modules/@fontsource/archivo-black/400.css">
+<link rel="stylesheet" href="/node_modules/@fontsource/vt323/400.css">
+<link rel="stylesheet" href="/node_modules/@fontsource/cinzel/600.css">
+<link rel="stylesheet" href="/node_modules/@fontsource/cinzel/700.css">
+<link rel="stylesheet" href="/node_modules/@fontsource/syne/600.css">
+<link rel="stylesheet" href="/node_modules/@fontsource/syne/700.css">
+<link rel="stylesheet" href="/node_modules/@fontsource/syne/800.css">
+<link rel="stylesheet" href="/node_modules/@fontsource/inter/400.css">
+<style>html,body{margin:0;background:#000}canvas{display:block;max-width:100vw;max-height:100vh;margin:auto}</style>
+</head><body><canvas id="c"></canvas>
+<script type="module">
+import { createStage } from './stage.js';
+import { THEMES } from './formats.js';
+import { fontStr } from './core.js';
+
+const q = new URLSearchParams(location.search);
+const scale = Number(q.get('scale') || 1);
+const base = '/p/';
+const j = async (u, fb) => { const r = await fetch(u + '?v=' + Date.now()); if (!r.ok) { if (fb !== undefined) return fb; throw new Error('introuvable : ' + u); } return r.json(); };
+
+async function main() {
+  const projet = await j(base + 'projet.json');
+  const timing = await j(base + (q.get('timing') || 'build/timing.json'));
+  const marque = await j('/marque.json', {});
+  const mod = await import(base + 'scenes.js?v=' + Date.now());
+  const scenes = (mod.default && mod.default.scenes) || mod.scenes || mod.default || [];
+  const theme = THEMES[projet.format];
+  if (!theme) throw new Error('format inconnu : ' + projet.format);
+  projet._nbBeats = timing.beats.length; projet._duree = timing.duree;
+  // polices : on force le chargement de chaque police du thème
+  const fams = Object.values(theme.polices);
+  await Promise.all(fams.map(f => document.fonts.load(fontStr(f, 40), 'AÀéÉçÇ«»0123')));
+  await Promise.all(['Inter', 'Anton'].map(n => document.fonts.load(`700 40px "${n}"`)));
+  await document.fonts.ready;
+  // images utilisées par les scènes
+  const images = {};
+  for (const s of scenes) if (s.src && !images[s.src]) {
+    images[s.src] = await new Promise(res => { const im = new Image(); im.onload = () => res(im); im.onerror = () => res(null); im.src = base + s.src; });
+  }
+  const stage = createStage({ canvas: document.getElementById('c'), projet, timing, scenes, theme, marque, images, scale });
+  window.FES = {
+    duree: stage.duree, beats: stage.beats, W: stage.W, H: stage.H, zones: stage.Z,
+    render: (t) => stage.render(t),
+    boites: (t) => stage.boxesAt(t),
+    chunks: stage.chunks.map(c => ({ s: c.s, e: c.e, texte: c.mots.map(m => m.t).join(' ') })),
+    image: (t, qual = 0.9, guides = false) => {
+      stage.render(t);
+      const cv = document.getElementById('c');
+      if (guides) {
+        const g = cv.getContext('2d'); const k = scale, S = stage.Z.sure;
+        g.save(); g.fillStyle = 'rgba(255,0,60,0.28)';
+        g.fillRect(0, 0, cv.width, S.y0 * k); g.fillRect(0, S.y1 * k, cv.width, cv.height); g.fillRect(0, 0, S.x0 * k, cv.height); g.fillRect(S.x1 * k, 0, cv.width, cv.height);
+        if (stage.Z.droite) g.fillRect(stage.Z.droite.x1 * k, stage.Z.droite.y * k, (S.x1 - stage.Z.droite.x1) * k, (S.y1 - stage.Z.droite.y) * k);
+        g.restore();
+      }
+      return cv.toDataURL('image/jpeg', qual);
+    },
+    erreurs: () => window.__erreurs || 0,
+  };
+  stage.render(Number(q.get('t') || 0.5));
+  if (q.get('lecture')) { const t0 = performance.now(); const loop = () => { const t = ((performance.now() - t0) / 1000) % stage.duree; stage.render(t); requestAnimationFrame(loop); }; loop(); }
+  window.FES_PRET = true;
+}
+main().catch(e => { window.FES_ERREUR = String(e && e.stack || e); console.error(e); });
+</script></body></html>

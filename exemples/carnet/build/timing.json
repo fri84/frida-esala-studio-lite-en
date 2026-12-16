@@ -1,0 +1,278 @@
+{
+ "duree": 14.37,
+ "langue": "en",
+ "fournisseur": "estimation",
+ "estime": true,
+ "beats": [
+  {
+   "i": 1,
+   "texte": "Your to-do list never ends?",
+   "s": 0.0,
+   "e": 1.664
+  },
+  {
+   "i": 2,
+   "texte": "Try the 1-3-5 method.",
+   "s": 2.189,
+   "e": 3.362
+  },
+  {
+   "i": 3,
+   "texte": "One big task. Three medium ones. Five small ones.",
+   "s": 3.888,
+   "e": 7.41
+  },
+  {
+   "i": 4,
+   "texte": "Nine tasks max: your day becomes realistic.",
+   "s": 7.936000000000001,
+   "e": 10.597
+  },
+  {
+   "i": 5,
+   "texte": "Try it tomorrow and tell me in the comments.",
+   "s": 11.122,
+   "e": 13.788
+  }
+ ],
+ "mots": [
+  {
+   "t": "Your",
+   "s": 0.15,
+   "e": 0.419,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "to-do",
+   "s": 0.449,
+   "e": 0.717,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "list",
+   "s": 0.747,
+   "e": 1.016,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "never",
+   "s": 1.046,
+   "e": 1.365,
+   "beat": 1,
+   "emph": true
+  },
+  {
+   "t": "ends?",
+   "s": 1.395,
+   "e": 1.664,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "Try",
+   "s": 2.249,
+   "e": 2.467,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "the",
+   "s": 2.497,
+   "e": 2.714,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "1-3-5",
+   "s": 2.744,
+   "e": 2.962,
+   "beat": 2,
+   "emph": true
+  },
+  {
+   "t": "method.",
+   "s": 2.992,
+   "e": 3.362,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "One",
+   "s": 3.948,
+   "e": 4.165,
+   "beat": 3,
+   "emph": true
+  },
+  {
+   "t": "big",
+   "s": 4.195,
+   "e": 4.413,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "task.",
+   "s": 4.443,
+   "e": 4.711,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "Three",
+   "s": 5.093,
+   "e": 5.413,
+   "beat": 3,
+   "emph": true
+  },
+  {
+   "t": "medium",
+   "s": 5.443,
+   "e": 5.813,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "ones.",
+   "s": 5.843,
+   "e": 6.112,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "Five",
+   "s": 6.494,
+   "e": 6.762,
+   "beat": 3,
+   "emph": true
+  },
+  {
+   "t": "small",
+   "s": 6.792,
+   "e": 7.111,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "ones.",
+   "s": 7.141,
+   "e": 7.41,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "Nine",
+   "s": 7.996,
+   "e": 8.264,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "tasks",
+   "s": 8.294,
+   "e": 8.614,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "max:",
+   "s": 8.644,
+   "e": 8.861,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "your",
+   "s": 9.076,
+   "e": 9.345,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "day",
+   "s": 9.375,
+   "e": 9.592,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "becomes",
+   "s": 9.622,
+   "e": 10.044,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "realistic.",
+   "s": 10.074,
+   "e": 10.597,
+   "beat": 4,
+   "emph": true
+  },
+  {
+   "t": "Try",
+   "s": 11.182,
+   "e": 11.4,
+   "beat": 5,
+   "emph": false
+  },
+  {
+   "t": "it",
+   "s": 11.43,
+   "e": 11.597,
+   "beat": 5,
+   "emph": false
+  },
+  {
+   "t": "tomorrow",
+   "s": 11.627,
+   "e": 12.099,
+   "beat": 5,
+   "emph": false
+  },
+  {
+   "t": "and",
+   "s": 12.129,
+   "e": 12.346,
+   "beat": 5,
+   "emph": false
+  },
+  {
+   "t": "tell",
+   "s": 12.376,
+   "e": 12.645,
+   "beat": 5,
+   "emph": false
+  },
+  {
+   "t": "me",
+   "s": 12.675,
+   "e": 12.842,
+   "beat": 5,
+   "emph": false
+  },
+  {
+   "t": "in",
+   "s": 12.872,
+   "e": 13.038,
+   "beat": 5,
+   "emph": false
+  },
+  {
+   "t": "the",
+   "s": 13.068,
+   "e": 13.286,
+   "beat": 5,
+   "emph": false
+  },
+  {
+   "t": "comments.",
+   "s": 13.316,
+   "e": 13.788,
+   "beat": 5,
+   "emph": true
+  }
+ ]
+}

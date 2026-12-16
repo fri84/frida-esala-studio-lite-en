@@ -1,0 +1,35 @@
+{
+  "name": "frida-esala-studio-lite-en",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Frida Esala Studio Lite (free, English): Claude turns a topic into an animated, captioned vertical video in 5 formats.",
+  "author": "Frida Esala",
+  "license": "SEE LICENSE IN ../LICENCE.md",
+  "scripts": {
+    "verifier": "node tools/studio.mjs verifier",
+    "navigateur": "playwright install chromium-headless-shell",
+    "python": "python3 -m venv .venv && .venv/bin/python3 -m pip install --quiet edge-tts"
+  },
+  "dependencies": {
+    "@fontsource/anton": "^5.1.0",
+    "@fontsource/archivo-black": "^5.3.1",
+    "@fontsource/bangers": "^5.1.0",
+    "@fontsource/caveat": "^5.1.0",
+    "@fontsource/cinzel": "^5.3.1",
+    "@fontsource/cormorant-garamond": "^5.1.0",
+    "@fontsource/dm-serif-display": "^5.3.1",
+    "@fontsource/fredoka": "^5.1.0",
+    "@fontsource/inter": "^5.1.0",
+    "@fontsource/jetbrains-mono": "^5.1.0",
+    "@fontsource/monoton": "^5.3.1",
+    "@fontsource/permanent-marker": "^5.3.1",
+    "@fontsource/playfair-display": "^5.1.0",
+    "@fontsource/press-start-2p": "^5.1.0",
+    "@fontsource/shrikhand": "^5.3.1",
+    "@fontsource/space-grotesk": "^5.1.0",
+    "@fontsource/syne": "^5.3.1",
+    "@fontsource/vt323": "^5.3.1",
+    "playwright": "1.57.0"
+  }
+}

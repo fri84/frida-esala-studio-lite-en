@@ -1,0 +1,13 @@
+beat  1    0.00-  2.21  She got this message from her bank.
+beat  2    2.73-  5.91  Your account is locked. Click here to unlock it.
+beat  3    6.43-  9.56  She almost clicked. Then she noticed one detail.
+beat  4   10.08- 13.16  A real bank will never ask for your codes by text.
+beat  5   13.68- 15.95  Share this to protect your loved ones.
+
+stressed words:
+  beat  1    1.94  bank.
+  beat  2    5.34  unlock
+  beat  3    9.19  detail.
+  beat  4   11.20  never
+  beat  5   15.34  loved
+  beat  5   15.69  ones.
