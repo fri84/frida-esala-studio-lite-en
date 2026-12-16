@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Frida Esala Studio — l'outil principal : projets, maquettes, rendu, export.
-// © Frida Esala. Tous droits réservés. Voir LICENCE.md.
+// © Frida Esala. All rights reserved. See LICENSE.md.
 import http from 'node:http';
 import fs from 'node:fs';
 import fsp from 'node:fs/promises';

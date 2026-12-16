@@ -12,7 +12,7 @@ Le script (script.txt) : un paragraphe = un beat (une scène). *mot* = mot accen
 Les lignes qui commencent par # sont des notes, ignorées.
 
 Sorties : audio/voix.mp3 et build/timing.json
-© Frida Esala. Tous droits réservés. Voir LICENCE.md.
+© Frida Esala. All rights reserved. See LICENSE.md.
 """
 import argparse, asyncio, base64, json, os, re, shutil, subprocess, sys, unicodedata, urllib.request, urllib.error
 from pathlib import Path

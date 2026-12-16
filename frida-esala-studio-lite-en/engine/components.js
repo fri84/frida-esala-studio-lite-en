@@ -1,6 +1,6 @@
 // Frida Esala Studio — les mises en page (composants) qu'une scène peut utiliser.
 // Chaque composant reçoit `c` (contexte du beat) et les propriétés de la scène.
-// © Frida Esala. Tous droits réservés. Voir LICENCE.md.
+// © Frida Esala. All rights reserved. See LICENSE.md.
 import { clamp, lerp, prog, ease, pulse, parseRich, fontStr, rgba, roundRect, noise1 } from './core.js';
 
 const fmtNombre = (v, dec, lang, groupes = true) => Number(v).toLocaleString(lang === 'en' ? 'en-US' : 'fr-FR', { minimumFractionDigits: dec, maximumFractionDigits: dec, useGrouping: groupes });

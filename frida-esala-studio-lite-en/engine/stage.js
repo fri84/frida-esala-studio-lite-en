@@ -1,5 +1,5 @@
 // Frida Esala Studio — la scène : timeline, caméra, transitions, sous-titres, zones sûres.
-// © Frida Esala. Tous droits réservés. Voir LICENCE.md.
+// © Frida Esala. All rights reserved. See LICENSE.md.
 import { clamp, lerp, prog, ease, pulse, parseRich, fitText, fontStr, rgba, roundRect, noise1, EMOJI_FONT } from './core.js';
 import { COMPONENTS } from './components.js';
 

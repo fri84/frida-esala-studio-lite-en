@@ -1,5 +1,5 @@
 // Frida Esala Studio — outils de base du moteur (maths, easing, texte riche).
-// © Frida Esala. Tous droits réservés. Voir LICENCE.md.
+// © Frida Esala. All rights reserved. See LICENSE.md.
 
 export const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
 export const lerp = (a, b, k) => a + (b - a) * k;

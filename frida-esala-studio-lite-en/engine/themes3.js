@@ -1,5 +1,5 @@
 // Frida Esala Studio — formats 31 à 52, tirés des formats faceless viraux (TikTok, 1 M+ de vues).
-// © Frida Esala. Tous droits réservés. Voir LICENCE.md.
+// © Frida Esala. All rights reserved. See LICENSE.md.
 import { clamp, lerp, ease, pulse, fontStr, rgba, roundRect, noise1, hash } from './core.js';
 import { legendeMots, carteSimple, pastilleSimple, grain, vignette, F } from './themes.js';
 

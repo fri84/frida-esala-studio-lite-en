@@ -1,6 +1,6 @@
 // Frida Esala Studio — les formats visuels (thèmes).
 // Un thème = polices + couleurs + fond animé + cartes + style de sous-titres + texture + transition.
-// © Frida Esala. Tous droits réservés. Voir LICENCE.md.
+// © Frida Esala. All rights reserved. See LICENSE.md.
 import { clamp, lerp, ease, pulse, fontStr, rgba, roundRect, noise1, hash, mix } from './core.js';
 
 // ---------- styles de sous-titres partagés ----------
