@@ -184,7 +184,7 @@ async function renderVideo(projet, { brouillon }) {
   }
   if (!mixIn.length) { fs.copyFileSync(muet, sortie); }
   else {
-    filters.push(`${mixIn.join('')}amix=inputs=${mixIn.length}:normalize=0:duration=longest,alimiter=limit=0.95,atrim=0:${duree.toFixed(3)}[a]`);
+    filters.push(`${mixIn.join('')}amix=inputs=${mixIn.length}:normalize=0:duration=longest,alimiter=limit=0.95,apad,atrim=0:${duree.toFixed(3)}[a]`);
     await ff([...inputs, '-filter_complex', filters.join(';'), '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', sortie]);
   }
   say(`✓ ${path.relative(process.cwd(), sortie)}  (${duree.toFixed(1)} s, ${Math.round((Date.now() - t0) / 1000)} s render)${timing.estime ? '  — ESTIMATED timing, no voice' : ''}`);
